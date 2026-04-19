@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Test User",
+    "email": "test@manzafir.com",
+    "phone": "9876543210",
+    "password": "test123",
+    "_id": "e2575f86f89141f6b8776b82",
+    "createdAt": "2026-04-02T05:59:27.279Z",
+    "updatedAt": "2026-04-02T05:59:27.279Z"
+  },
+  {
+    "name": "Ayush Qriocity",
+    "email": "ayush.qriocity@gmail.com",
+    "phone": "1234567890",
+    "password": "ayush.qriocity@gmail.com",
+    "_id": "3541da2233ba4cfc80c77de8",
+    "createdAt": "2026-04-02T06:27:20.908Z",
+    "updatedAt": "2026-04-02T06:27:20.908Z"
+  },
+  {
+    "name": "Ayuwsh",
+    "email": "ayush.qriocity@gmail.com",
+    "phone": "1234567890",
+    "password": "ayush.qriocity@gmail.com",
+    "_id": "b9518fb74ff7402c9f012c3d",
+    "createdAt": "2026-04-02T06:33:02.825Z",
+    "updatedAt": "2026-04-02T06:33:02.825Z"
+  },
+  {
+    "name": "test1@gmail.com",
+    "email": "test1@gmail.com",
+    "phone": "6381390886",
+    "password": "test1@gmail.com",
+    "_id": "eb06605599744c389d8cd88c",
+    "createdAt": "2026-04-08T16:25:44.142Z",
+    "updatedAt": "2026-04-08T16:28:32.722Z",
+    "trips": [
+      "a1d7e5ea958644acace81b01"
+    ]
+  },
+  {
+    "name": "mohammedthareefcr7@gmail.com",
+    "email": "mohammedthareefcr7@gmail.com",
+    "phone": "123643567890",
+    "password": "mohammedthareefcr7@gmail.com",
+    "_id": "0222cf36035746e9a62be400",
+    "createdAt": "2026-04-08T18:12:10.341Z",
+    "updatedAt": "2026-04-08T18:14:57.531Z",
+    "trips": [
+      "1291ecc5f4854aada7f1c34a"
+    ]
+  },
+  {
+    "name": "thareef",
+    "email": "mohammedthareefcr7@gmail.com",
+    "phone": "6381390886",
+    "password": "thareef",
+    "_id": "fd49707391614a78bd7389ce",
+    "createdAt": "2026-04-19T17:24:36.206Z",
+    "updatedAt": "2026-04-19T17:24:36.208Z"
+  },
+  {
+    "name": "tharefff",
+    "email": "jeffina@karunya.edu.in",
+    "phone": "6381390886",
+    "password": "123456",
+    "_id": "b4a6b5c9243a48ab8256b310",
+    "createdAt": "2026-04-19T17:28:32.369Z",
+    "updatedAt": "2026-04-19T17:28:32.370Z"
+  }
+]

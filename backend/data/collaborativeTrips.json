@@ -1,0 +1,646 @@
+[
+  {
+    "tripName": "Summer",
+    "description": "enjoy",
+    "destination": {
+      "country": "India",
+      "city": "Lucknow"
+    },
+    "dates": {
+      "startDate": "2026-04-03",
+      "endDate": "2026-04-11"
+    },
+    "budget": {
+      "total": "50000",
+      "perPerson": "10000"
+    },
+    "settings": {
+      "isPrivate": false,
+      "allowInvites": true,
+      "requireApproval": false
+    },
+    "participants": [
+      {
+        "user": "3541da2233ba4cfc80c77de8",
+        "role": "creator",
+        "joinedAt": "2026-04-02T06:34:11.282Z"
+      }
+    ],
+    "itinerary": [
+      {
+        "_id": "95698bdd5efd4efeb79f5bca",
+        "day": 1,
+        "activities": [
+          {
+            "_id": "792132aefbe54f93859f69a1",
+            "time": "11:00",
+            "activity": "Private airport transfer and check-in to a luxury suite",
+            "location": "Chaudhary Charan Singh International Airport (LKO) to The Taj Mahal Lucknow",
+            "cost": 150,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "78f0431ad67845afb3591482",
+            "time": "13:30",
+            "activity": "Gourmet Awadhi Lunch at Oudhyana",
+            "location": "Oudhyana, The Taj Mahal Lucknow, Vipin Khand, Gomti Nagar",
+            "cost": 100,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "d2be98472ebc4090bcd37551",
+            "time": "15:30",
+            "activity": "Relaxation and Spa Treatment",
+            "location": "Jiva Spa, The Taj Mahal Lucknow",
+            "cost": 250,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "9d1fe0dcc780475a8f2f6cb4",
+            "time": "18:00",
+            "activity": "Evening Stroll and Luxury Shopping in Hazratganj",
+            "location": "Hazratganj Market, Lucknow",
+            "cost": 100,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "2c3c45b0797e4e6bb2249b5d",
+            "time": "20:30",
+            "activity": "Fine Dining at Falaknuma",
+            "location": "Falaknuma, Hotel Clarks Avadh, 8 Mahatma Gandhi Marg, Hazratganj",
+            "cost": 120,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          }
+        ]
+      },
+      {
+        "_id": "7f9b55e862d148dc96078737",
+        "day": 2,
+        "activities": [
+          {
+            "_id": "fb8175c090b141a68bf1aec5",
+            "time": "09:30",
+            "activity": "Private Heritage Tour of Bara Imambara and Rumi Darwaza",
+            "location": "Bara Imambara, Husainabad Trust Road; Rumi Darwaza, Old Chowk",
+            "cost": 150,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "88648ea5972d4411940847c5",
+            "time": "12:00",
+            "activity": "Visit to Chota Imambara (Husainabad Imambara)",
+            "location": "Chota Imambara, Husainabad Trust Road",
+            "cost": 50,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "0f5d6f12073243edb77b39e9",
+            "time": "13:30",
+            "activity": "Curated Street Food Tasting Tour",
+            "location": "Aminabad & Chowk areas (e.g., Tunday Kababi, Rahim's Kulcha Nahari, Prakash Kulfi)",
+            "cost": 80,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "bd3ba2c9ca2542b9b79eb0a3",
+            "time": "16:00",
+            "activity": "Private Awadhi Cooking Masterclass",
+            "location": "Arranged at a private residence or a luxury hotel kitchen",
+            "cost": 300,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "7f40eeb3625149e986202c77",
+            "time": "20:00",
+            "activity": "Exclusive Chef's Table Dinner",
+            "location": "L-14, Renaissance Lucknow Hotel, Vipin Khand, Gomti Nagar",
+            "cost": 200,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          }
+        ]
+      },
+      {
+        "_id": "a3f9183c2bb746cbb182e567",
+        "day": 3,
+        "activities": [
+          {
+            "_id": "744f1cf3662e4632b0a8609f",
+            "time": "10:00",
+            "activity": "Private Chikankari Workshop Visit and Bespoke Shopping",
+            "location": "SEWA Lucknow or a high-end boutique in Chowk/Hazratganj",
+            "cost": 150,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "3729f3dc4b78405a8335e083",
+            "time": "12:00",
+            "activity": "Visit to La Martiniere College",
+            "location": "La Martiniere College, La Martiniere Road, Martin Purva",
+            "cost": 30,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "719fc7f38dc04f2cbfb057c9",
+            "time": "13:30",
+            "activity": "Traditional Awadhi Thali Lunch",
+            "location": "Dastarkhwan, 29, B.N. Road, Lalbagh",
+            "cost": 70,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "3d6114b874424006a7e701ea",
+            "time": "16:00",
+            "activity": "Leisure, Last-Minute Luxury Shopping or Spa",
+            "location": "Hotel or selected luxury stores (e.g., attar perfumes, bespoke jewelry)",
+            "cost": 200,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          },
+          {
+            "_id": "fc5a78db6fd94441a724370a",
+            "time": "19:00",
+            "activity": "Farewell Dinner at a Specialty Restaurant & Private Airport Transfer",
+            "location": "Kava, Hyatt Regency Lucknow (for a global buffet with live stations) or a customized private dinner experience, followed by LKO Airport",
+            "cost": 180,
+            "addedBy": "3541da2233ba4cfc80c77de8",
+            "votes": []
+          }
+        ]
+      }
+    ],
+    "accommodations": [],
+    "transportation": [],
+    "packingList": [],
+    "chatMessages": [
+      {
+        "_id": "7c0a5b5c82a8426dbd512a69",
+        "sender": "3541da2233ba4cfc80c77de8",
+        "content": "hi",
+        "messageType": "text",
+        "timestamp": "2026-04-02T06:34:24.405Z"
+      }
+    ],
+    "status": "planning",
+    "_id": "80ecb026decb460990c8f678",
+    "createdAt": "2026-04-02T06:34:11.282Z",
+    "updatedAt": "2026-04-02T06:35:24.660Z"
+  },
+  {
+    "tripName": "Summaer",
+    "description": "enjoy with friends ",
+    "destination": {
+      "country": "Indian",
+      "city": "Chennai"
+    },
+    "dates": {
+      "startDate": "2026-04-08",
+      "endDate": "2026-04-18"
+    },
+    "budget": {
+      "total": "500000",
+      "perPerson": "100000"
+    },
+    "settings": {
+      "isPrivate": false,
+      "allowInvites": true,
+      "requireApproval": false
+    },
+    "participants": [
+      {
+        "user": "0222cf36035746e9a62be400",
+        "role": "creator",
+        "joinedAt": "2026-04-08T18:17:11.243Z"
+      }
+    ],
+    "itinerary": [
+      {
+        "_id": "0e2ba3dbb4614bf08c386a39",
+        "day": 1,
+        "activities": [
+          {
+            "_id": "ca46d07dff024a6eba272617",
+            "time": "10:00",
+            "activity": "Arrive at Chennai International Airport (MAA).",
+            "location": "Chennai International Airport, Tirusulam, Chennai, Tamil Nadu 600027",
+            "cost": 0,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "a4aa0b08dd9f4b979b7a0828",
+            "time": "11:00",
+            "activity": "Check-in to hotel and freshen up.",
+            "location": "The Leela Palace Chennai, MRC Nagar, Raja Annamalai Puram, Chennai, Tamil Nadu 600028",
+            "cost": 0,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "6a225e9bd89c46d495e3760d",
+            "time": "13:00",
+            "activity": "Lunch: Authentic South Indian Thali.",
+            "location": "Saravana Bhavan, T. Nagar Branch, 67, Usman Rd, T. Nagar, Chennai, Tamil Nadu 600017",
+            "cost": 500,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "5ac20c4d1ef247e3ac3635c6",
+            "time": "15:00",
+            "activity": "Visit Mylapore Temple Complex.",
+            "location": "Kapaleeshwarar Temple, 23, North Mada Street, Mylapore, Chennai, Tamil Nadu 600004",
+            "cost": 100,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "99060340d24241b7b159f5a1",
+            "time": "17:00",
+            "activity": "Evening walk and street food tasting at Marina Beach.",
+            "location": "Marina Beach, Kamarajar Salai, Chennai, Tamil Nadu 600004",
+            "cost": 300,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "6c2b6243052f46a6b5144ab6",
+            "time": "19:30",
+            "activity": "Dinner: Seafood specialties.",
+            "location": "The Marina, The Leela Palace Chennai, MRC Nagar, Raja Annamalai Puram, Chennai, Tamil Nadu 600028",
+            "cost": 2000,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          }
+        ]
+      },
+      {
+        "_id": "f322abe41fb449078b04d845",
+        "day": 2,
+        "activities": [
+          {
+            "_id": "e9796ede0a534fe3a58c6def",
+            "time": "07:00",
+            "activity": "Morning workout at a premium gym.",
+            "location": "Gold's Gym, Phoenix Marketcity, Velachery Main Road, Velachery, Chennai, Tamil Nadu 600042",
+            "cost": 1500,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "b89188088d8b44c28bbeb8a3",
+            "time": "09:00",
+            "activity": "Healthy breakfast at a cafe.",
+            "location": "Art of Delight Cafe, 10, Bishop Wallers Ave, Mylapore, Chennai, Tamil Nadu 600004",
+            "cost": 700,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "365fabb971f7441e9aba73f7",
+            "time": "10:30",
+            "activity": "Visit Fort St. George and the Government Museum.",
+            "location": "Fort St. George, Rajaji Salai, Chennai, Tamil Nadu 600009",
+            "cost": 500,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "3ff7f8198ab04998a810840c",
+            "time": "13:00",
+            "activity": "Lunch: Chettinad cuisine.",
+            "location": "Anjappar Chettinad Restaurant, Nungambakkam Branch, 14, Sterling Rd, Nungambakkam, Chennai, Tamil Nadu 600034",
+            "cost": 1000,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "32fab2c4651a4ed2a5531069",
+            "time": "15:00",
+            "activity": "Explore DakshinaChitra Heritage Museum.",
+            "location": "DakshinaChitra Heritage Museum, Muttukadu, East Coast Rd, Chennai, Tamil Nadu 603103",
+            "cost": 400,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "b0bc601949c5473888b59f64",
+            "time": "18:00",
+            "activity": "Relax and rejuvenate at the hotel spa.",
+            "location": "The Leela Palace Chennai Spa",
+            "cost": 5000,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "64faff6ee92b4c11ba167c9d",
+            "time": "20:00",
+            "activity": "Dinner: Modern Indian cuisine.",
+            "location": "ITC Grand Chola, Anna Salai, Guindy, Chennai, Tamil Nadu 600032",
+            "cost": 2500,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          }
+        ]
+      },
+      {
+        "_id": "29116911859c4563a4d5272a",
+        "day": 3,
+        "activities": [
+          {
+            "_id": "92d4041c9c674c8181509ca6",
+            "time": "08:00",
+            "activity": "Morning jog along the East Coast Road (ECR).",
+            "location": "East Coast Road (ECR), starting from Besant Nagar",
+            "cost": 0,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "7e34548bb8974f17a9a8b2b1",
+            "time": "09:30",
+            "activity": "Breakfast: Filter coffee and Idiyappam.",
+            "location": "Murugan Idli Shop, T. Nagar Branch, 10, Sannidhi St, T. Nagar, Chennai, Tamil Nadu 600017",
+            "cost": 400,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "e5fd1b764a934367a0b8fc02",
+            "time": "11:00",
+            "activity": "Explore Cholamandal Artists' Village.",
+            "location": "Cholamandal Artists' Village, Injambakkam, East Coast Road, Chennai, Tamil Nadu 600115",
+            "cost": 300,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "6d7232f111f9496fb8459c60",
+            "time": "13:00",
+            "activity": "Lunch: Biryani experience.",
+            "location": "Buhari Sons, Anna Salai Branch, 7, Anna Salai, Anna Salai, Chennai, Tamil Nadu 600002",
+            "cost": 800,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "30804af8967343e49aff1685",
+            "time": "15:00",
+            "activity": "Last-minute souvenir shopping.",
+            "location": "Spencer Plaza, 769, Anna Salai, Anna Salai, Chennai, Tamil Nadu 600002",
+            "cost": 2000,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          },
+          {
+            "_id": "887bc67e0da64b78bf01f01a",
+            "time": "17:00",
+            "activity": "Head to Chennai International Airport (MAA) for departure.",
+            "location": "Chennai International Airport, Tirusulam, Chennai, Tamil Nadu 600027",
+            "cost": 1000,
+            "addedBy": "0222cf36035746e9a62be400",
+            "votes": []
+          }
+        ]
+      }
+    ],
+    "accommodations": [],
+    "transportation": [],
+    "packingList": [],
+    "chatMessages": [],
+    "status": "planning",
+    "_id": "72925a51d4bf4488a6e71647",
+    "createdAt": "2026-04-08T18:17:11.244Z",
+    "updatedAt": "2026-04-08T18:19:00.347Z"
+  },
+  {
+    "tripName": "ooty",
+    "description": "ooty trip",
+    "destination": {
+      "country": "india",
+      "city": "nilgiris"
+    },
+    "dates": {
+      "startDate": "2026-04-27",
+      "endDate": "2026-04-30"
+    },
+    "budget": {
+      "total": "20000",
+      "perPerson": "5000"
+    },
+    "settings": {
+      "isPrivate": false,
+      "allowInvites": true,
+      "requireApproval": false
+    },
+    "participants": [
+      {
+        "user": "eb06605599744c389d8cd88c",
+        "role": "creator",
+        "joinedAt": "2026-04-19T17:34:38.906Z"
+      }
+    ],
+    "itinerary": [
+      {
+        "_id": "8b925a3747e64baeb42d8a98",
+        "day": 1,
+        "activities": [
+          {
+            "_id": "672258e6cd98427c960111c5",
+            "time": "11:00",
+            "activity": "Arrive at Coimbatore Airport (CJB) and transfer to Ooty.",
+            "location": "Coimbatore Airport to Ooty (approx. 3-4 hours drive)",
+            "cost": 4000,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "635751212ad644a5be804e42",
+            "time": "14:00",
+            "activity": "Check-in to hotel and have lunch.",
+            "location": "Ooty Town",
+            "cost": 1500,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "5cd189814e1d4189bbd6bb0d",
+            "time": "15:30",
+            "activity": "Visit the Government Botanical Gardens.",
+            "location": "Ooty Botanical Gardens, Vannarpettai, Ooty",
+            "cost": 150,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "6c679477a945453e9c09c8e9",
+            "time": "17:30",
+            "activity": "Explore the Ooty Tea Museum and Factory.",
+            "location": "Madahalli, Ooty",
+            "cost": 200,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "acabd720f2ee488f93b0451d",
+            "time": "19:00",
+            "activity": "Stroll around Ooty Lake and enjoy a boat ride (optional).",
+            "location": "Ooty Lake, Ooty",
+            "cost": 500,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "900bfe2dd2354b6b8d89c431",
+            "time": "20:30",
+            "activity": "Dinner.",
+            "location": "Ooty Town",
+            "cost": 1000,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          }
+        ]
+      },
+      {
+        "_id": "dfce60e4f75049b5a1e39ef6",
+        "day": 2,
+        "activities": [
+          {
+            "_id": "ba4c8884971b48119b37a592",
+            "time": "09:00",
+            "activity": "Visit Doddabetta Peak.",
+            "location": "Doddabetta Peak, Ooty",
+            "cost": 100,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "4587db4a14e8495594850c29",
+            "time": "10:30",
+            "activity": "Explore the Emerald Lake.",
+            "location": "Emerald Lake, Ooty",
+            "cost": 0,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "246817cdb8974869b3297a45",
+            "time": "12:30",
+            "activity": "Lunch at a local restaurant.",
+            "location": "Near Emerald Lake or on the way to Kotagiri",
+            "cost": 1000,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "a61c88748dbb49008e93f1ec",
+            "time": "14:00",
+            "activity": "Drive to Kotagiri and visit Catherine Falls.",
+            "location": "Catherine Falls, Kotagiri",
+            "cost": 50,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "865fcbbe763242fa8c584bdd",
+            "time": "16:00",
+            "activity": "Visit the Dolphin's Nose viewpoint.",
+            "location": "Dolphin's Nose, Kotagiri",
+            "cost": 50,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "4dc9a7ed852f44da8210b768",
+            "time": "18:00",
+            "activity": "Return to Ooty.",
+            "location": "Kotagiri to Ooty",
+            "cost": 0,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "278cfc22668940cc9c19876f",
+            "time": "20:00",
+            "activity": "Dinner.",
+            "location": "Ooty Town",
+            "cost": 1500,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          }
+        ]
+      },
+      {
+        "_id": "56bc82b3790a4851917d7d54",
+        "day": 3,
+        "activities": [
+          {
+            "_id": "11b334a36b204577bd38d334",
+            "time": "08:00",
+            "activity": "Board the Nilgiri Mountain Railway (Toy Train) from Ooty to Coonoor.",
+            "location": "Ooty Railway Station to Coonoor Railway Station",
+            "cost": 1000,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "7ef0b9a35c4a416f85084997",
+            "time": "10:30",
+            "activity": "Arrive in Coonoor and visit Sim's Park.",
+            "location": "Sim's Park, Coonoor",
+            "cost": 150,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "d2266ce549524a2293210416",
+            "time": "12:00",
+            "activity": "Visit the Dolphin's Nose viewpoint (Coonoor side).",
+            "location": "Dolphin's Nose, Coonoor",
+            "cost": 50,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "f14bb870e2504c7581fb7624",
+            "time": "13:00",
+            "activity": "Lunch in Coonoor.",
+            "location": "Coonoor Town",
+            "cost": 1200,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          },
+          {
+            "_id": "29ef1bf5613544749740762b",
+            "time": "14:30",
+            "activity": "Transfer from Coonoor to Coimbatore Airport (CJB) for departure.",
+            "location": "Coonoor to Coimbatore Airport (approx. 3-4 hours drive)",
+            "cost": 4000,
+            "addedBy": "eb06605599744c389d8cd88c",
+            "votes": []
+          }
+        ]
+      }
+    ],
+    "accommodations": [],
+    "transportation": [],
+    "packingList": [],
+    "chatMessages": [],
+    "status": "planning",
+    "_id": "ca054a36b1f647dd913b17c8",
+    "createdAt": "2026-04-19T17:34:38.916Z",
+    "updatedAt": "2026-04-19T17:35:00.609Z"
+  }
+]

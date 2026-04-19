@@ -1,0 +1,32 @@
+[
+  {
+    "groupSize": "10",
+    "budget": "20000",
+    "startingLocation": "varkala",
+    "travelPreferences": [
+      "Beaches",
+      "Mountains"
+    ],
+    "user": "eb06605599744c389d8cd88c",
+    "_id": "a1d7e5ea958644acace81b01",
+    "createdAt": "2026-04-08T16:28:32.719Z",
+    "updatedAt": "2026-04-08T16:28:32.719Z"
+  },
+  {
+    "groupSize": "5",
+    "budget": "200000",
+    "startingLocation": "chennai",
+    "travelPreferences": [
+      "Beaches",
+      "Waterfalls",
+      "Temples",
+      "Historical Sites",
+      "Mountains",
+      "Forests"
+    ],
+    "user": "0222cf36035746e9a62be400",
+    "_id": "1291ecc5f4854aada7f1c34a",
+    "createdAt": "2026-04-08T18:14:57.528Z",
+    "updatedAt": "2026-04-08T18:14:57.528Z"
+  }
+]
